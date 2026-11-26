@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!--
+        最小模块：没有 Activity、没有 Application、没有界面。
+        安装后只出现在 LSPosed 模块列表里（META-INF/xposed/* 由 KSP 生成）。
+        label = 模块名称，description = 模块描述，框架直接从这里读。
+    -->
+    <application
+        android:allowBackup="false"
+        android:description="@string/module_description"
+        android:icon="@drawable/ic_launcher"
+        android:label="@string/app_name"
+        android:supportsRtl="true">
+
+        <!-- LSPosed 读取的推荐作用域（与入口注解的 scope 保持一致） -->
+        <meta-data
+            android:name="xposedscope"
+            android:resource="@array/xposed_scope" />
+    </application>
+
+</manifest>

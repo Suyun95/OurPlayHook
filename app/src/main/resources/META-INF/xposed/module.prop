@@ -1,0 +1,5 @@
+minApiVersion=102
+targetApiVersion=102
+staticScope=true
+autoHotReload=false
+description=对 OurPlay 加速器实现 Pro+ 会员、去广告

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 推荐作用域：Google Play 版 + 应用商店版，两个都注入 -->
+    <string-array name="xposed_scope">
+        <item>com.excean.gspace</item>
+        <item>com.excean.splay</item>
+    </string-array>
+</resources>

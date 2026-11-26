@@ -1,0 +1,10 @@
+[versions]
+agp = "9.4.1"
+# libxposed 现代 Xposed API，102 为当前最新（LSPosed 2.2.x 起支持）
+libxposed = "102.0.0"
+
+[libraries]
+libxposed-api = { module = "io.github.libxposed:api", version.ref = "libxposed" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
